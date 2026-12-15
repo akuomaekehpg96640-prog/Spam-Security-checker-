@@ -1,5 +1,5 @@
 # ============================================
-# MESSAGEGUARD AI
+# SPAM S CHECK 
 # INTELLIGENT SMS SPAM DETECTION SYSTEM
 # Streamlit Application
 # ============================================
@@ -17,8 +17,8 @@ import streamlit as st
 # ============================================
 
 st.set_page_config(
-    page_title="MessageGuard AI",
-    page_icon="🛡️",
+    page_title="Spam sec Check",
+    page_icon="🧾",
     layout="centered"
 )
 
@@ -213,7 +213,7 @@ def prepare_message(message):
 
 sample_messages = {
     "Spam example": (
-        "Congratulations! You have won a £1,000 prize. "
+        "Congratulations! You have won a £1,000,000 prize. "
         "Call now to claim your reward!"
     ),
 
@@ -233,15 +233,15 @@ sample_messages = {
 # 11. APPLICATION HEADER
 # ============================================
 
-st.title("🛡️ MessageGuard AI")
+st.title("📋 Spam security Check")
 
 st.subheader(
-    "Intelligent SMS Spam Detection System"
+    "An Awesome SMS Spam Detection System"
 )
 
 st.write(
     """
-    MessageGuard AI uses Natural Language Processing
+    Spam security check AI uses Natural Language Processing
     and Machine Learning to identify potentially
     unwanted or suspicious SMS messages.
     """
@@ -254,7 +254,7 @@ st.divider()
 # 12. MESSAGE INPUT AND SAMPLE SELECTION
 # ============================================
 
-st.markdown("### Analyze an SMS Message")
+st.markdown("### Check an SMS Message")
 
 selected_sample = st.selectbox(
     "Try a sample message:",
@@ -284,7 +284,7 @@ st.caption(
 )
 
 analyze_button = st.button(
-    "🔍 Analyze Message",
+    "🔍 Checking Message",
     type="primary",
     use_container_width=True
 )
@@ -299,7 +299,7 @@ if analyze_button:
     if not message.strip():
 
         st.warning(
-            "Please enter an SMS message before analyzing."
+            "Please enter a message before checking."
         )
 
     else:
@@ -307,7 +307,7 @@ if analyze_button:
         try:
 
             with st.spinner(
-                "MessageGuard AI is analyzing your message..."
+                "Spam Security checker is analyzing your message..."
             ):
 
                 input_data, urls, emails = prepare_message(
@@ -318,7 +318,7 @@ if analyze_button:
 
             st.divider()
 
-            st.markdown("### Analysis Result")
+            st.markdown("### Checking Result")
 
             if prediction == "spam":
 
@@ -405,7 +405,7 @@ if analyze_button:
                 fraudulent, and a message classified as SPAM
                 may sometimes be legitimate.
 
-                MessageGuard AI does not open links, verify
+                Spam sec Check does not open links, verify
                 website reputation, or guarantee that a
                 message is safe.
                 """
@@ -429,7 +429,7 @@ if analyze_button:
 st.divider()
 
 st.caption(
-    "MessageGuard AI | NLP and Machine Learning"
+    "Spam Security Checker | NLP and Machine Learning"
 )
 
 st.caption(
